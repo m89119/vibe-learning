@@ -1,7 +1,7 @@
 #!/bin/bash
 # Vibe Learning：安裝，或者更新到最新（只支援 Mac）。
 #
-#   curl -fsSL https://raw.githubusercontent.com/Malemow/vibe-learning/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/m89119/vibe-learning/main/install.sh | bash
 #
 # 做的事：
 #   1. 確認這臺 Mac 上裝了 Claude Code
@@ -17,7 +17,7 @@ set -euo pipefail
 # 整個指令碼包在 main 裡：用 curl … | bash 執行時，bash 先讀完整個指令碼再執行
 main() {
 
-  REPO="Malemow/vibe-learning"
+  REPO="m89119/vibe-learning"
   BRANCH="main"
   DIR="${VIBE_LEARNING_DIR:-$HOME/.claude/skills/vibe-learning}"
   DATA="${VIBE_LEARNING_HOME:-$HOME/.vibe-learning}"

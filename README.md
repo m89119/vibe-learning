@@ -27,7 +27,7 @@
 **方法一（推薦）**：開啟 Claude Code，把這句話發給它：
 
 ```
-幫我安裝 Vibe Learning：https://github.com/Malemow/vibe-learning
+幫我安裝 Vibe Learning：https://github.com/m89119/vibe-learning
 ```
 
 一兩分鐘就裝好。裝好後瀏覽器會自己開啟首頁，桌面上多一個「Vibe Learning」圖示，Claude 會告訴你怎麼用。
@@ -37,18 +37,18 @@
 Mac：開啟「終端」，貼上這一行，按 Return：
 
 ```
-curl -fsSL https://raw.githubusercontent.com/Malemow/vibe-learning/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/m89119/vibe-learning/main/install.sh | bash
 ```
 
 Windows：開啟「PowerShell」（在「開始」功能表搜尋 PowerShell），貼上這一行，按 Enter：
 
 ```
-irm https://raw.githubusercontent.com/Malemow/vibe-learning/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/m89119/vibe-learning/main/install.ps1 | iex
 ```
 
 ### 給 Claude 看：幫使用者安裝時照這個做
 
-1. Mac：在終端執行 `curl -fsSL https://raw.githubusercontent.com/Malemow/vibe-learning/main/install.sh | bash`。Windows：執行 `powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/Malemow/vibe-learning/main/install.ps1 | iex"`。它會確認裝了 Claude Code，把程式放到 `~/.claude/skills/vibe-learning/`（同時是一個 skill，以後使用者打 `/vibe-learning` 就能用），沒有 18 版以上的 Node 就下載一份只給它用的（放在 `~/.vibe-learning/_node/`），再做圖示（Mac 在「應用程式」裡，Windows 在「開始」功能表裡）、桌面放快捷方式、開啟首頁。不需要管理員密碼。
+1. Mac：在終端執行 `curl -fsSL https://raw.githubusercontent.com/m89119/vibe-learning/main/install.sh | bash`。Windows：執行 `powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/m89119/vibe-learning/main/install.ps1 | iex"`。它會確認裝了 Claude Code，把程式放到 `~/.claude/skills/vibe-learning/`（同時是一個 skill，以後使用者打 `/vibe-learning` 就能用），沒有 18 版以上的 Node 就下載一份只給它用的（放在 `~/.vibe-learning/_node/`），再做圖示（Mac 在「應用程式」裡，Windows 在「開始」功能表裡）、桌面放快捷方式、開啟首頁。不需要管理員密碼。
 2. 中途出錯，照報錯的話處理。多半是網路：上 GitHub 或 nodejs.org 要開代理的，請使用者開啟代理再執行一次。
 3. 跑完，把最後「裝好了」那一段原樣轉告使用者。
 
